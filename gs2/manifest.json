@@ -1,0 +1,23 @@
+
+{
+  "name": "Tuo N Tap - Food 4 Vibe",
+  "short_name": "TuoNTap",
+  "description": "Authentic Ghanaian Flavors from Labadi, Accra.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#E31B23",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1512058560366-cd24295f7004?auto=format&fit=crop&q=80&w=192",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1512058560366-cd24295f7004?auto=format&fit=crop&q=80&w=512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
